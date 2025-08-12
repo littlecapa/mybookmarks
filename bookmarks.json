@@ -1,0 +1,78 @@
+{
+    "collection": [
+        {
+            "category": "Social Media",
+            "pages": [
+                {
+                    "title": "Facebook",
+                    "description": "Connect with friends and the world.",
+                    "url": "https://www.facebook.com/",
+                    "icon": "https://www.facebook.com/favicon.ico"
+                },
+                {
+                    "title": "Twitter",
+                    "description": "Breaking news, entertainment, and sports.",
+                    "url": "https://twitter.com/",
+                    "icon": "https://twitter.com/favicon.ico"
+                },
+                {
+                    "title": "LinkedIn",
+                    "description": "Professional networking and job search.",
+                    "url": "https://www.linkedin.com/",
+                    "icon": "https://www.linkedin.com/favicon.ico"
+                }
+            ]
+        },
+        {
+            "category": "Development",
+            "pages": [
+                {
+                    "title": "GitHub",
+                    "description": "Platform for developers to host and review code.",
+                    "url": "https://github.com/",
+                    "icon": "https://github.com/favicon.ico"
+                },
+                {
+                    "title": "Stack Overflow",
+                    "description": "Q&A site for professional and enthusiast programmers.",
+                    "url": "https://stackoverflow.com/",
+                    "icon": "https://cdn.sstatic.net/Sites/stackoverflow/Img/favicon.ico"
+                }
+            ]
+        },
+        {
+            "category": "News",
+            "pages": [
+                {
+                    "title": "BBC News",
+                    "description": "Latest news, breaking news and analysis.",
+                    "url": "https://www.bbc.com/news",
+                    "icon": "https://www.bbc.com/favicon.ico"
+                },
+                {
+                    "title": "The New York Times",
+                    "description": "All the news that's fit to print.",
+                    "url": "https://www.nytimes.com/",
+                    "icon": "https://www.nytimes.com/favicon.ico"
+                }
+            ]
+        },
+        {
+            "category": "Tools",
+            "pages": [
+                {
+                    "title": "Google",
+                    "description": "Search the world's information.",
+                    "url": "https://www.google.com/",
+                    "icon": "https://www.google.com/favicon.ico"
+                },
+                {
+                    "title": "ChatGPT",
+                    "description": "An AI-powered conversational agent.",
+                    "url": "https://chat.openai.com/",
+                    "icon": "https://chat.openai.com/favicon.ico"
+                }
+            ]
+        }
+    ]
+}

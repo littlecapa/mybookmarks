@@ -1,0 +1,85 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    background-color: #f0f2f5;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+#bookmark-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.category-section {
+    grid-column: 1 / -1;
+}
+
+.category-section h2 {
+    text-align: center;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.bookmark-tile {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 150px;
+}
+
+.bookmark-tile:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+}
+
+.tile-icon {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 10px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.tile-title {
+    font-size: 1.2em;
+    font-weight: 600;
+    margin: 0;
+}
+
+.tile-description {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 5px;
+}
+
+.error-message {
+    display: none; /* Standardmäßig versteckt */
+    padding: 15px;
+    margin: 20px auto;
+    background-color: #ffcccc;
+    border: 1px solid #ff0000;
+    border-radius: 8px;
+    color: #cc0000;
+    font-weight: bold;
+    text-align: center;
+    max-width: 600px;
+}
